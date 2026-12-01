@@ -205,8 +205,13 @@
                             </div>
                             <h3>SyncEquip</h3>
                             <ul class="project-bullets">
-                                <li>SyncEquip is a Java plugin for coordinating equipment changes across multiplayer groups. It allows administrators to create shared loadouts and timed equipment sequences, while persistent squad management gives players a straightforward way to organize and join groups. The plugin was designed to make coordinated changes predictable and safe for each player’s inventory, even when several actions need to happen at once.</li>
-                                <li>Developing SyncEquip involved building the systems that keep those actions coordinated during live gameplay. A tick-based synchronization system and centralized scheduler manage timing, cooldowns, cancellations, and cleanup. To check that these features work together reliably, I created an automated testing framework with JUnit, MockBukkit, and Mineflayer. It now has 347 passing tests and includes simulations with up to five players.</li>
+                                <li>SyncEquip is a Minecraft server plugin that lets an administrator give a group of players the same equipment at the same time. The administrator can configure loadouts and control how players receive or remove items. Players can join persistent squads through invitations or designated locations, making it easier to coordinate equipment changes during a server event.</li>
+                                <li>
+                                    <ul class="project-dots">
+                                        <li>Built a tick-based system and centralized scheduler to coordinate equipment changes during live gameplay, including timing, cooldowns, cancellations, and cleanup.</li>
+                                        <li>Created an automated test framework using JUnit, MockBukkit, and Mineflayer, with 347 passing tests and simulations involving up to five players.</li>
+                                    </ul>
+                                </li>
                             </ul>
                             <div class="project-stats">
                                 <a href="https://github.com/irev1ak1n/syncequip" target="_blank" rel="noopener" class="project-stat project-stat-github" aria-label="SyncEquip source code on GitHub">
@@ -242,8 +247,13 @@
                             </div>
                             <h3>PortalDirector</h3>
                             <ul class="project-bullets">
-                                <li>PortalDirector is a Java plugin for creating coordinated scenes with large groups of players. It brings together configurable portal formations, player coordination, and automated event sequences so administrators can stage complex events through a single system. Reusable recordings and optional arena restoration also make it easier to prepare and repeat scenes.</li>
-                                <li>Building for larger scenes required making the planning process efficient and the saved sequences dependable. Spatial indexing and terrain caching reduced planning time for a 1,000-portal benchmark from 81.7 ms to 14.6 ms. The plugin also stores scene data through asynchronous recording and SQLite/JDBC workflows, with atomic writes, database migrations, and crash recovery to protect saved work. I developed automated coverage for these systems, including 230 passing unit tests and 12 successful multiplayer test runs.</li>
+                                <li>PortalDirector is a Minecraft server plugin for setting up coordinated scenes with many players. Administrators can configure portal locations, coordinate when players appear, and trigger event sequences, such as opening portals before a group enters an arena.</li>
+                                <li>
+                                    <ul class="project-dots">
+                                        <li>Reduced planning time for a 1,000-portal benchmark from 81.7 ms to 14.6 ms using spatial indexing and terrain caching.</li>
+                                        <li>Implemented scene storage with SQLite/JDBC, database migrations, and crash recovery. Automated coverage includes 230 passing unit tests and 12 multiplayer test runs.</li>
+                                    </ul>
+                                </li>
                             </ul>
                             <div class="project-stats">
                                 <a href="https://github.com/irev1ak1n/portal-director" target="_blank" rel="noopener" class="project-stat project-stat-github" aria-label="PortalDirector source code on GitHub">
