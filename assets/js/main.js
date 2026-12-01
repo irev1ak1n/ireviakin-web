@@ -384,8 +384,7 @@ let openAboutModal = function () {};
             i = (n + total) % total;
             track.style.transform = 'translateX(-' + (i * 100) + '%)';
         }
-        box.querySelector('.slideshow-prev').addEventListener('click', function () { go(i - 1); });
-        box.querySelector('.slideshow-next').addEventListener('click', function () { go(i + 1); });
+var timer = null;        function stop() { clearInterval(timer); }        function start() { stop(); timer = setInterval(function () { go(i + 1); }, 5000); }        box.querySelector('.slideshow-prev').addEventListener('click', function () { go(i - 1); start(); });        box.querySelector('.slideshow-next').addEventListener('click', function () { go(i + 1); start(); });        start();
     });
 })();
 
