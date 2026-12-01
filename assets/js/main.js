@@ -385,8 +385,11 @@ let openAboutModal = function () {};
             track.style.transform = 'translateX(-' + (i * 100) + '%)';
         }
         var timer = null;
+        var hovered = false;
         function stop() { clearInterval(timer); }
-        function start() { stop(); timer = setInterval(function () { go(i + 1); }, 5000); }
+        function start() { stop(); if (!hovered) timer = setInterval(function () { go(i + 1); }, 5000); }
+        box.addEventListener('mouseenter', function () { hovered = true; stop(); });
+        box.addEventListener('mouseleave', function () { hovered = false; start(); });
         box.querySelector('.slideshow-prev').addEventListener('click', function () { go(i - 1); start(); });
         box.querySelector('.slideshow-next').addEventListener('click', function () { go(i + 1); start(); });
         start();
