@@ -205,15 +205,8 @@
                             </div>
                             <h3>SyncEquip</h3>
                             <ul class="project-bullets">
-                                <li>SyncEquip is a Minecraft Java plugin designed to simplify coordinated equipment management for large groups of players. It automates synchronized equipping and unequipping of armor, weapons, and other equipment, with customizable timing, loadouts, and squad management. Players can join squads through invitations or designated blocks, making large-scale coordination more efficient without requiring manual synchronization.</li>
-                                <li>
-                                    <ul class="project-dots">
-                                        <li>Engineered a tick-based synchronization system enabling multiplayer squads to equip and unequip armor, weapons, and other equipment simultaneously with customizable timing and loadouts.</li>
-                                        <li>Implemented persistent squad management with invitation-based and block-triggered joining, configurable equipment sequences, and inventory-safe item handling.</li>
-                                        <li>Developed a centralized sequence scheduler with cooldown management, cancellation handling, and automated cleanup to ensure consistent multiplayer synchronization.</li>
-                                        <li>Built an automated testing framework using JUnit, MockBukkit, and Mineflayer, achieving 347 passing tests and validating synchronized equipment changes across five simulated players.</li>
-                                    </ul>
-                                </li>
+                                <li>SyncEquip is a Java plugin for coordinating equipment changes across multiplayer groups. It allows administrators to create shared loadouts and timed equipment sequences, while persistent squad management gives players a straightforward way to organize and join groups. The plugin was designed to make coordinated changes predictable and safe for each player’s inventory, even when several actions need to happen at once.</li>
+                                <li>Developing SyncEquip involved building the systems that keep those actions coordinated during live gameplay. A tick-based synchronization system and centralized scheduler manage timing, cooldowns, cancellations, and cleanup. To check that these features work together reliably, I created an automated testing framework with JUnit, MockBukkit, and Mineflayer. It now has 347 passing tests and includes simulations with up to five players.</li>
                             </ul>
                             <div class="project-stats">
                                 <a href="https://github.com/irev1ak1n/syncequip" target="_blank" rel="noopener" class="project-stat project-stat-github" aria-label="SyncEquip source code on GitHub">
@@ -249,15 +242,8 @@
                             </div>
                             <h3>PortalDirector</h3>
                             <ul class="project-bullets">
-                                <li>PortalDirector is a Minecraft Java plugin designed to simplify large-scale cinematic scenes for content creators working with dozens or hundreds of players. It combines customizable portal formations, coordinated player appearances, TNT attacks, and automated cinematic sequences into one system, allowing creators to produce scenes such as portal-filled skies, emerging armies, and waves of TNT minecarts through a single command without manually controlling every element.</li>
-                                <li>
-                                    <ul class="project-dots">
-                                        <li>Optimized procedural portal generation through spatial indexing and terrain caching, reducing benchmark planning time for 1,000 portals from 81.7 ms to 14.6 ms.</li>
-                                        <li>Implemented asynchronous scene persistence with atomic file writes and SQLite/JDBC-backed recording workflows, including database migrations and crash recovery.</li>
-                                        <li>Developed reusable recording sequences, administrator-only Paper API client-side portal previews, and optional WorldEdit/FAWE API arena restoration.</li>
-                                        <li>Expanded automated coverage using JUnit, MockBukkit, and Mineflayer to 230 passing unit tests and 12 individually successful live multiplayer test suites.</li>
-                                    </ul>
-                                </li>
+                                <li>PortalDirector is a Java plugin for creating coordinated scenes with large groups of players. It brings together configurable portal formations, player coordination, and automated event sequences so administrators can stage complex events through a single system. Reusable recordings and optional arena restoration also make it easier to prepare and repeat scenes.</li>
+                                <li>Building for larger scenes required making the planning process efficient and the saved sequences dependable. Spatial indexing and terrain caching reduced planning time for a 1,000-portal benchmark from 81.7 ms to 14.6 ms. The plugin also stores scene data through asynchronous recording and SQLite/JDBC workflows, with atomic writes, database migrations, and crash recovery to protect saved work. I developed automated coverage for these systems, including 230 passing unit tests and 12 successful multiplayer test runs.</li>
                             </ul>
                             <div class="project-stats">
                                 <a href="https://github.com/irev1ak1n/portal-director" target="_blank" rel="noopener" class="project-stat project-stat-github" aria-label="PortalDirector source code on GitHub">
