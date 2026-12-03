@@ -1003,3 +1003,23 @@ body.menu-locked {
         font-size: 0.65rem;
     }
 }
+.hero-actions {
+    display: grid;
+    grid-template-columns: repeat(2, max-content);
+    justify-content: start;
+}
+
+.hero-actions .hero-btn-center {
+    grid-column: 1 / -1;
+    justify-self: center;
+}
+
+.hero-actions .btn-ember:nth-child(3) {
+    animation-delay: 1.24s;
+}
+
+@media (max-width: 900px) {
+    .hero-actions {
+        justify-content: center;
+    }
+}
