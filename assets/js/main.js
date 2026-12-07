@@ -375,26 +375,6 @@ let openAboutModal = function () {};
         });
     }
 })();
-(function () {
-    document.querySelectorAll('.project-slideshow').forEach(function (box) {
-        var track = box.querySelector('.slideshow-track');
-        var total = track.children.length;
-        var i = 0;
-        function go(n) {
-            i = (n + total) % total;
-            track.style.transform = 'translateX(-' + (i * 100) + '%)';
-        }
-        var timer = null;
-        var hovered = false;
-        function stop() { clearInterval(timer); }
-        function start() { stop(); if (!hovered) timer = setInterval(function () { go(i + 1); }, 5000); }
-        box.addEventListener('mouseenter', function () { hovered = true; stop(); });
-        box.addEventListener('mouseleave', function () { hovered = false; start(); });
-        box.querySelector('.slideshow-prev').addEventListener('click', function () { go(i - 1); start(); });
-        box.querySelector('.slideshow-next').addEventListener('click', function () { go(i + 1); start(); });
-        start();
-    });
-})();
 
 (function () {
     document.querySelectorAll('.hc-preview').forEach(function (box) {
