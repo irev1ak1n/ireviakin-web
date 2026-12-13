@@ -1023,3 +1023,14 @@ body.menu-locked {
         justify-content: center;
     }
 }
+
+.hero-actions [hidden] {
+    display: none;
+}
+
+/* With the resume button hidden, show the two remaining buttons in one row. */
+.hero-actions:has(> [hidden]) .hero-btn-center {
+    grid-column: auto;
+    justify-self: auto;
+    order: -1;
+}
